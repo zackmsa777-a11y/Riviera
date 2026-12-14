@@ -2,7 +2,7 @@
 
 **One Chiron. A 1.6 km coastal loop. No traffic.** Drive the wide right-hander in the afternoon sun, switch to moonlight, or take a run through the covered gallery in the cockpit.
 
-[**Download for Windows x64**](https://github.com/zackmsa777-a11y/Riviera/releases/download/v1.0.0/Riviera-Windows.zip) · [Watch the 30 s drive](https://github.com/zackmsa777-a11y/Riviera/releases/download/v1.0.0/Riviera-Coast.mp4) · [Build from source](Docs/BUILD.md) · [All downloads](https://github.com/zackmsa777-a11y/Riviera/releases/tag/v1.0.0)
+[**Download for Windows x64**](https://github.com/zackmsa777-a11y/Riviera/releases/download/v1.0.0/Riviera-Windows.zip) · [Watch the 30 s drive](https://github.com/zackmsa777-a11y/Riviera/releases/download/v1.0.0/Riviera-Tunnel.mp4) · [Build from source](Docs/BUILD.md) · [All downloads](https://github.com/zackmsa777-a11y/Riviera/releases/tag/v1.0.0)
 
 ![The blue Chiron sliding along the coast with the active wing raised and smoke coming off the rear tyres](Docs/Images/slide.webp)
 
@@ -33,7 +33,11 @@ The three drives run in the game. [Footage.h](Source/Riviera/Footage.h) feeds st
 
 **Try this first.** Hold W, start turning right around 80 km/h and pull the handbrake for half a second. Release it, countersteer briefly and unwind the wheel. A clean catch banks the slide. A hit cancels it. For a standing rev, hold Space and W, then release W to hear the exhaust pop.
 
-[Full controls and photo mode](DRIVE.txt) · [Crash test video](https://github.com/zackmsa777-a11y/Riviera/releases/download/v1.0.0/Riviera-Crash.mp4)
+[Full controls and photo mode](DRIVE.txt) · [Tour all three drives with telemetry](Docs/DRIVES.md) · [Crash test video](https://github.com/zackmsa777-a11y/Riviera/releases/download/v1.0.0/Riviera-Crash.mp4)
+
+[![The Chiron leaving the gallery in a four-second excerpt from the game](Docs/Images/run.webp)](Docs/DRIVES.md)
+
+**Tunnel Run** · [Watch all 30 seconds](https://github.com/zackmsa777-a11y/Riviera/releases/download/v1.0.0/Riviera-Tunnel.mp4) · 200.9 km/h peak · 40.94 m drift · [See the driver inputs](Docs/DRIVES.md)
 
 ## Inside the car
 
@@ -65,7 +69,7 @@ The Windows release averaged **71.67 fps in chase view** and **71.19 fps in the 
 
 ## Project and credits
 
-Riviera is a single-player Unreal Engine 5.9 C++ project built with OpenAI Codex. The screenshots above are from the game. The downloadable videos show an earlier development build. The in-game demonstrations use the current build.
+Riviera is a single-player Unreal Engine 5.9 C++ project built with OpenAI Codex. The screenshots above are from the game. Tunnel Run was captured from the release project. Coast Run and Crash Test show earlier development builds. All three in-game drives use the current simulation.
 
 The 2017 Chiron model is by **Bob Kimani (Kimz Auto)**, shared by apexmesh, adapted by 1337Impact and further modified for Riviera. The vehicle and its adaptations are **CC BY-NC**. This is an independent, noncommercial fan project. Bugatti and Chiron belong to their respective owners. There is no affiliation with Bugatti, Epic Games or any racing game studio.
 

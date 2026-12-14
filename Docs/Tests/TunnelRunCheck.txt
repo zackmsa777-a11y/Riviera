@@ -1,0 +1,6 @@
+Game state and independent 180 Hz simulation | maximum delta {'speed': 0.005, 'gear': 0.0, 's': 0.005, 'throttle': 0.005, 'steering': 0.0005, 'offset': 0.005, 'rpm': 0.5, 'hand': 0.0, 'slip': 0.005, 'damage': 0.0, 'angle': 0.0, 'night': 0.0}
+Travelled 983.5 m, peak 200.90 km/h, contacts 0, longest drift 40.94 m, maximum slip 35.92 deg
+File Riviera-Tunnel.mp4 h264 1920 1080 60/1 1800 aac 2 48000 30.000000
+Audio peak -2.72 dBFS | RMS -16.30 dBFS | quietest 100 ms -22.96 dBFS | zero-lag correlation to direct stereo 0.99977
+Decoded 1800 frames, 0 timing gaps | mean image level 52.0 to 139.4 | exact repeated thumbnails 0 | largest change before 480
+PASS

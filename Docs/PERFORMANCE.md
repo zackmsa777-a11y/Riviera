@@ -61,6 +61,6 @@ The separate [stall run](Tests/StallRelease.csv) measured 145.7 ms between game 
 | [Tyres](Tests/Tyres.log) | 1,444,184 contact evaluations, including 18,940 unloaded evaluations returning zero grip and force |
 | [Rebounds](Tests/Rebounds.log) | 250,000 barrier states, 122,040 impacts and a maximum measured kinetic energy ratio of 1.0 |
 | [Solver](Tests/physics.log) · [Laps](Tests/laps.log) | 360,000 randomized steps, 208 impact and repair cases, catch tests across frame rates and full laps at several speeds |
-| [Driver inputs](Tests/Handling.log) | 2,025 uncorrected-path input combinations per assist mode, including countersteer timing and brake-distance tests |
+| [Driver inputs](Tests/Handling.log) | 2,025 open-loop input combinations per assist mode, including countersteer timing and brake-distance tests |
 
 Run the [build and verification steps](BUILD.md) to collect fresh results. The CSV files contain lap and engine timing only.
