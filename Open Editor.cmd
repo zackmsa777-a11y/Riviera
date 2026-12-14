@@ -2,6 +2,7 @@
 setlocal
 pushd "%~dp0"
 set "UEBASE=%USERPROFILE%\Epic Games\UE_5.9\Engine"
+if not exist "%UEBASE%\Binaries\Win64\UnrealEditor.exe" set "UEBASE=%ProgramFiles%\Epic Games\UE_5.9\Engine"
 set "TEMP=%~dp0Local\Temp"
 set "TMP=%TEMP%"
 set "UE-LocalDataCachePath=%~dp0Local\DDC"

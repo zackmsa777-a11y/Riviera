@@ -3,6 +3,9 @@ param([string]$UnrealHome = "$env:USERPROFILE\Epic Games\UE_5.9", [string]$Archi
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 if(!$Archive){$Archive=Join-Path $root "Local\Package"}
+if(!$PSBoundParameters.ContainsKey('UnrealHome') -and !(Test-Path "$UnrealHome\Engine")){
+ $UnrealHome=Join-Path $env:ProgramFiles 'Epic Games\UE_5.9'
+}
 $engine = Join-Path $UnrealHome 'Engine'
 $project = Join-Path $root 'Riviera.uproject'
 if(!(Test-Path "$engine\Build\BatchFiles\Build.bat")){throw 'Pass the installed Unreal 5.9 directory with -UnrealHome.'}

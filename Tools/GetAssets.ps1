@@ -15,6 +15,18 @@ foreach($name in $packs){
     $entry=@($manifest|Where-Object {($_ -split '\s+')[-1] -eq $asset})
     if($entry.Count -ne 1){throw "Expected one checksum for $asset"}
     $hash=($entry[0] -split '\s+')[0]
+    # Check installed files before downloading or expanding a second copy.
+    $index=Get-Content -LiteralPath (Join-Path $root "Docs\Manifests\$name-files.txt")
+    $missing=@{}
+    foreach($line in $index){
+        $expected,$rel=($line -split '  ',2)
+        $dest=Join-Path $root $rel
+        if(!(Test-Path -LiteralPath $dest)){$missing[$rel]=$expected;continue}
+        if((Get-FileHash -LiteralPath $dest).Hash -ne $expected){
+            throw "Local edits detected at $rel. Back up those files or use a clean checkout."
+        }
+    }
+    if(!$missing.Count){Write-Host "$name is up to date. Verified $($index.Count) files.";continue}
     $path=Join-Path $cache $asset
     if($OfflineFolder){$path=Join-Path $OfflineFolder $asset}
     if(!(Test-Path -LiteralPath $path)){
