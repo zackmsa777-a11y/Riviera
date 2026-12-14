@@ -1,0 +1,10 @@
+NativeH lap 55.872 contacts 0 frames 4043
+total mean 72.33 fps, p95 18.66 ms, p99 21.80 ms, max 30.44 ms, >33ms 0, mean scale 96.1%, empty PCM 0
+day mean 75.14 fps, p95 17.20 ms, p99 19.87 ms, max 24.83 ms, >33ms 0, mean scale 92.7%, empty PCM 0
+night mean 69.37 fps, p95 20.04 ms, p99 22.46 ms, max 30.44 ms, >33ms 0, mean scale 100.0%, empty PCM 0
+Slow frames [(4174, 30.44, 1582), (4154, 27.46, 1568), (4195, 26.08, 1596), (238, 24.83, 9)]
+CabinH lap 55.872 contacts 0 frames 3797
+total mean 67.94 fps, p95 21.05 ms, p99 23.82 ms, max 26.42 ms, >33ms 0, mean scale 94.4%, empty PCM 0
+day mean 70.53 fps, p95 20.49 ms, p99 23.46 ms, max 25.44 ms, >33ms 0, mean scale 89.8%, empty PCM 0
+night mean 65.20 fps, p95 21.42 ms, p99 24.27 ms, max 26.42 ms, >33ms 0, mean scale 99.7%, empty PCM 0
+Slow frames [(3940, 26.42, 1589), (3954, 26.37, 1598), (3936, 26.31, 1586), (3930, 25.95, 1581)]

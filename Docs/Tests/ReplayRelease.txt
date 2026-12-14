@@ -1,0 +1,28 @@
+0108  PASS  title                        0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0440  PASS  sliding                     64.91m    92.21km/h   slip -33.55   gear 2   view 0   mix block 512
+0990  PASS  inside                     348.99m   134.80km/h   slip  -1.13   gear 3   view 3   mix block 512
+1619  PASS  night                      708.79m   134.75km/h   slip -34.52   gear 2   view 0   mix block 512
+1920  PASS  coast full distance        884.13m   100.25km/h   slip  -1.13   gear 2   view 0   mix block 512
+1933  PASS  return after coast           0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+2119  PASS  glance                      41.75m    91.58km/h   slip  -2.94   gear 2   view 0   mix block 512
+2795  PASS  hard strike                514.42m   140.40km/h   slip +74.57   gear 0   view 1   mix block 512
+2798  PASS  suspension unload          516.20m   139.83km/h   slip +64.70   gear 0   view 1   mix block 512
+2821  PASS  contact restored           529.61m   124.56km/h   slip  -5.58   gear 0   view 1   mix block 512
+3003  PASS  no drift from crash        572.94m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+3144  PASS  breakaway distance         572.94m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+3164  PASS  reset wreck                  0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+3291  PASS  pause demo                   0.03m     1.98km/h   slip  +0.00   gear 1   view 0   mix block 512
+3320  PASS  paused                       0.03m     1.98km/h   slip  +0.00   gear 1   view 0   mix block 512
+3384  PASS  photo demo                   3.16m    28.90km/h   slip  +0.00   gear 1   view 0   mix block 512
+3410  PASS  photo frozen                 3.16m    28.90km/h   slip  +0.00   gear 1   view 0   mix block 512
+3435  PASS  demo resume                  6.24m    41.02km/h   slip  +0.00   gear 1   view 0   mix block 512
+3446  PASS  take wheel                   8.52m    48.11km/h   slip  +0.00   gear 1   view 0   mix block 512
+3578  PASS  return confirmation         44.12m   102.12km/h   slip  +0.00   gear 2   view 0   mix block 512
+3601  PASS  back to title                0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+3630  PASS  tunnel start               1251.15m     6.51km/h   slip  +7.65   gear 1   view 0   mix block 512
+4099  PASS  tunnel sprint              1470.11m   198.69km/h   slip  -0.98   gear 4   view 0   mix block 512
+4144  PASS  exit adaptation            1509.51m   170.79km/h   slip  -0.54   gear 4   view 0   mix block 512
+4294  PASS  no partial record            8.39m   135.94km/h   slip  +0.93   gear 3   view 0   mix block 512
+4422  PASS  sunlit drift                83.53m   115.25km/h   slip -35.61   gear 2   view 0   mix block 512
+5420  PASS  tunnel full distance       634.47m   160.18km/h   slip  -0.40   gear 3   view 0   mix block 512
+5432  PASS  tunnel end                   0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512

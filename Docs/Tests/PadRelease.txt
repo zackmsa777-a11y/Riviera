@@ -1,0 +1,15 @@
+0121  PASS  paint and night              0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0182  PASS  demo motors idle             0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0215  PASS  demo and dead zone           0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0244  PASS  progressive throttle         0.44m     8.24km/h   slip  +0.00   gear 1   view 0   mix block 512
+0282  PASS  stick and handbrake          2.66m    11.22km/h   slip  +7.44   gear 1   view 0   mix block 512
+0283  PASS  active grip vibration        2.71m    10.95km/h   slip  +7.49   gear 1   view 0   mix block 512
+0317  PASS  brake and countersteer       4.04m     4.82km/h   slip  -7.68   gear 1   view 0   mix block 512
+0391  PASS  look behind                  3.54m     2.58km/h   slip  +0.00   gear -1   view 1   mix block 512
+0417  PASS  photo                        3.32m     1.91km/h   slip  -0.00   gear -1   view 0   mix block 512
+0445  PASS  photo motors idle            3.32m     1.91km/h   slip  -0.00   gear -1   view 0   mix block 512
+0469  PASS  photo orbit, aperture        3.32m     1.91km/h   slip  -0.00   gear -1   view 0   mix block 512
+0498  PASS  photo exit                   3.18m     1.33km/h   slip  -0.00   gear -1   view 1   mix block 512
+0555  PASS  menu time                    3.14m     1.15km/h   slip  -0.00   gear -1   view 1   mix block 512
+0612  PASS  assist and gearbox           3.07m     0.00km/h   slip  +0.00   gear 1   view 1   mix block 512
+0635  PASS  restart                      0.00m     0.00km/h   slip  +0.00   gear 1   view 1   mix block 512

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 424" width="1100" height="424" role="img" aria-label="Mean frame time and internal resolution by 25 metre section">
+<rect width="1100" height="424" fill="#0d1623"/>
+<rect x="554" width="474" y="60" height="310" fill="#17263a"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#aec2d8">
+<text x="80" y="33" font-size="17" fill="#ffffff" text-anchor="start">RIVIERA   /   FRAME TIME BY ROAD SECTION</text>
+<path d="M801 27L825 27" stroke="#1dccc8" stroke-dasharray="none"/>
+<text x="830" y="32" font-size="15" fill="#1dccc8" text-anchor="start">Chase</text>
+<path d="M917 27L941 27" stroke="#ffb769" stroke-dasharray="none"/>
+<text x="946" y="32" font-size="15" fill="#ffb769" text-anchor="start">Cockpit</text>
+<text x="96" y="81" font-size="15" fill="#e9d5a8" text-anchor="start">DAY</text>
+<text x="569" y="81" font-size="15" fill="#b4ccfb" text-anchor="start">NIGHT</text>
+<path d="M80.0 92L80.0 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="80.0" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">0</text>
+<path d="M198.5 92L198.5 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="198.5" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">200</text>
+<path d="M317.0 92L317.0 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="317.0" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">400</text>
+<path d="M435.5 92L435.5 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="435.5" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">600</text>
+<path d="M554.0 92L554.0 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="554.0" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">800</text>
+<path d="M672.5 92L672.5 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="672.5" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">1000</text>
+<path d="M791.0 92L791.0 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="791.0" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">1200</text>
+<path d="M909.5 92L909.5 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="909.5" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">1400</text>
+<path d="M1028.0 92L1028.0 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="1028.0" y="396" font-size="15" fill="#aec2d8" text-anchor="middle">1600</text>
+<text x="1058" y="396" font-size="15" fill="#aec2d8" text-anchor="start">m</text>
+<path d="M80 238L1028 238" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="243" font-size="15" fill="#aec2d8" text-anchor="end">10 ms</text>
+<path d="M80 202L1028 202" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="207" font-size="15" fill="#aec2d8" text-anchor="end">13 ms</text>
+<path d="M80 166L1028 166" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="171" font-size="15" fill="#aec2d8" text-anchor="end">16 ms</text>
+<path d="M80 130L1028 130" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="135" font-size="15" fill="#aec2d8" text-anchor="end">19 ms</text>
+<path d="M80 94L1028 94" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="99" font-size="15" fill="#aec2d8" text-anchor="end">22 ms</text>
+<path d="M80 370L1028 370" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="375" font-size="15" fill="#aec2d8" text-anchor="end">60%</text>
+<path d="M80 330L1028 330" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="335" font-size="15" fill="#aec2d8" text-anchor="end">80%</text>
+<path d="M80 290L1028 290" stroke="#30435a" stroke-dasharray="none"/>
+<text x="67" y="295" font-size="15" fill="#aec2d8" text-anchor="end">100%</text>
+<path d="M80 158.0L1028 158.0" stroke="#9aaabf" stroke-dasharray="4,5"/>
+<text x="1034" y="162.0" font-size="13" fill="#aec2d8" text-anchor="start">60 fps</text>
+<text x="80" y="276" font-size="13" fill="#ffffff" text-anchor="start">INTERNAL RESOLUTION</text>
+<polyline points="87.4,173.9 102.2,180.7 117.0,192.7 131.8,206.8 146.7,216.5 161.5,217.3 176.3,213.5 191.1,205.3 205.9,204.5 220.7,201.2 235.5,196.0 250.3,200.6 265.2,197.9 280.0,192.5 294.8,187.4 309.6,192.9 324.4,200.8 339.2,201.5 354.0,201.9 368.8,199.6 383.7,185.9 398.5,166.2 413.3,158.9 428.1,180.7 442.9,182.2 457.7,186.3 472.5,193.6 487.3,195.8 502.2,196.0 517.0,198.3 531.8,199.8 546.6,200.3 561.4,191.5 576.2,189.6 591.0,195.1 605.8,198.0 620.7,197.6 635.5,195.5 650.3,195.9 665.1,196.3 679.9,195.5 694.7,193.1 709.5,191.7 724.3,190.9 739.2,192.1 754.0,192.0 768.8,188.5 783.6,186.9 798.4,190.2 813.2,187.2 828.0,180.1 842.8,189.6 857.7,200.7 872.5,197.9 887.3,191.9 902.1,184.2 916.9,176.1 931.7,169.8 946.5,161.4 961.3,160.7 976.2,154.1 991.0,155.8 1005.8,147.0 1020.6,155.6" fill="none" stroke="#1dccc8" stroke-linejoin="round" stroke-width="2.8"/>
+<polyline points="87.4,320.0 102.2,320.0 117.0,320.0 131.8,320.0 146.7,316.5 161.5,312.0 176.3,311.3 191.1,304.0 205.9,304.0 220.7,301.2 235.5,296.0 250.3,296.0 265.2,292.2 280.0,290.0 294.8,290.0 309.6,290.0 324.4,290.0 339.2,290.0 354.0,290.0 368.8,290.0 383.7,290.0 398.5,290.0 413.3,293.3 428.1,298.0 442.9,298.0 457.7,298.0 472.5,298.0 487.3,298.0 502.2,295.9 517.0,290.0 531.8,290.0 546.6,290.0 561.4,290.0 576.2,290.0 591.0,290.0 605.8,290.0 620.7,290.0 635.5,290.0 650.3,290.0 665.1,290.0 679.9,290.0 694.7,290.0 709.5,290.0 724.3,290.0 739.2,290.0 754.0,290.0 768.8,290.0 783.6,290.0 798.4,290.0 813.2,290.0 828.0,290.0 842.8,290.0 857.7,290.0 872.5,290.0 887.3,290.0 902.1,290.0 916.9,290.0 931.7,290.0 946.5,290.0 961.3,294.4 976.2,299.3 991.0,309.9 1005.8,322.0 1020.6,339.6" fill="none" stroke="#1dccc8" stroke-linejoin="round" stroke-width="2.8"/>
+<polyline points="87.4,172.6 102.2,175.8 117.0,184.3 131.8,196.3 146.7,210.8 161.5,211.2 176.3,209.9 191.1,204.7 205.9,202.5 220.7,200.7 235.5,197.9 250.3,200.4 265.2,199.0 280.0,191.0 294.8,190.4 309.6,192.8 324.4,198.1 339.2,195.3 354.0,194.6 368.8,190.7 383.7,185.3 398.5,172.4 413.3,166.1 428.1,176.9 442.9,177.5 457.7,181.5 472.5,185.9 487.3,188.4 502.2,191.0 517.0,200.3 531.8,202.2 546.6,200.7 561.4,187.9 576.2,185.6 591.0,191.3 605.8,193.7 620.7,196.2 635.5,199.7 650.3,198.7 665.1,198.2 679.9,194.9 694.7,194.0 709.5,193.1 724.3,192.6 739.2,192.4 754.0,191.5 768.8,190.1 783.6,192.1 798.4,191.8 813.2,180.6 828.0,182.9 842.8,191.6 857.7,199.9 872.5,199.3 887.3,196.9 902.1,187.9 916.9,176.6 931.7,168.7 946.5,160.4 961.3,163.8 976.2,159.8 991.0,157.2 1005.8,151.0 1020.6,157.2" fill="none" stroke="#ffb769" stroke-linejoin="round" stroke-width="2.8"/>
+<polyline points="87.4,320.0 102.2,320.0 117.0,320.0 131.8,320.0 146.7,320.0 161.5,312.7 176.3,312.0 191.1,308.8 205.9,304.0 220.7,304.0 235.5,298.8 250.3,296.0 265.2,296.0 280.0,290.4 294.8,290.0 309.6,290.0 324.4,290.0 339.2,290.0 354.0,290.0 368.8,290.0 383.7,290.0 398.5,290.0 413.3,290.0 428.1,290.0 442.9,290.0 457.7,290.0 472.5,290.0 487.3,290.0 502.2,290.0 517.0,290.0 531.8,290.0 546.6,290.0 561.4,290.0 576.2,290.0 591.0,290.0 605.8,290.0 620.7,290.0 635.5,290.0 650.3,290.0 665.1,290.0 679.9,290.0 694.7,290.0 709.5,290.0 724.3,290.0 739.2,290.0 754.0,290.0 768.8,290.0 783.6,290.0 798.4,290.0 813.2,290.0 828.0,290.0 842.8,290.0 857.7,290.0 872.5,290.0 887.3,290.0 902.1,290.0 916.9,290.0 931.7,290.0 946.5,291.0 961.3,298.0 976.2,298.5 991.0,309.2 1005.8,320.1 1020.6,332.9" fill="none" stroke="#ffb769" stroke-linejoin="round" stroke-width="2.8"/>
+</g></svg>

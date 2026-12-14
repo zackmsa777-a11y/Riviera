@@ -1,0 +1,20 @@
+0122  PASS  blank space                  0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0136  PASS  coast hover                  0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0149  PASS  coast click                  0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0175  PASS  pause demo                   0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0189  PASS  time of day                  0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0208  PASS  forward paint                0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0222  PASS  previous paint               0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0249  PASS  title confirmation           0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0267  PASS  back to title                0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0292  PASS  crash click                  0.30m     8.89km/h   slip  +0.00   gear 1   view 0   mix block 512
+0338  PASS  take control                 5.07m    29.84km/h   slip  +0.00   gear 1   view 0   mix block 512
+0373  PASS  disable vibration            6.71m    29.29km/h   slip  +0.00   gear 1   view 0   mix block 512
+0385  PASS  select detail                6.71m    29.29km/h   slip  +0.00   gear 1   view 0   mix block 512
+0406  PASS  restore adaptive             6.71m    29.29km/h   slip  +0.00   gear 1   view 0   mix block 512
+0412  PASS  restore vibration            6.71m    29.29km/h   slip  +0.00   gear 1   view 0   mix block 512
+0426  PASS  resume                       8.06m    28.88km/h   slip  +0.00   gear 1   view 0   mix block 512
+0488  PASS  return from driving          0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0500  PASS  title settings wrap          0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0522  PASS  hold drive button            0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0554  PASS  drive release                0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512

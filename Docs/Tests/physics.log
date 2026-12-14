@@ -1,0 +1,16 @@
+ 24 Hz, assist=1. Peak 30.04 deg, drift 18.95 m, end  -0.00 deg, lateral 3.70 m, hits 0
+ 30 Hz, assist=1. Peak 29.93 deg, drift 18.80 m, end  -0.00 deg, lateral 3.41 m, hits 0
+ 45 Hz, assist=1. Peak 30.31 deg, drift 18.79 m, end  -0.00 deg, lateral 3.45 m, hits 0
+ 60 Hz, assist=1. Peak 30.06 deg, drift 18.41 m, end   0.00 deg, lateral 3.04 m, hits 0
+ 90 Hz, assist=1. Peak 30.02 deg, drift 18.70 m, end  -0.00 deg, lateral 3.60 m, hits 0
+120 Hz, assist=1. Peak 30.06 deg, drift 18.53 m, end  -0.00 deg, lateral 3.47 m, hits 0
+144 Hz, assist=1. Peak 30.06 deg, drift 18.53 m, end  -0.00 deg, lateral 3.47 m, hits 0
+ 24 Hz, assist=0. Peak 35.27 deg, drift 20.77 m, end   0.01 deg, lateral 3.12 m, hits 0
+ 30 Hz, assist=0. Peak 35.08 deg, drift 20.22 m, end   0.01 deg, lateral 2.51 m, hits 0
+ 45 Hz, assist=0. Peak 35.88 deg, drift 21.34 m, end   0.01 deg, lateral 3.88 m, hits 0
+ 60 Hz, assist=0. Peak 35.34 deg, drift 20.06 m, end   0.02 deg, lateral 2.33 m, hits 0
+ 90 Hz, assist=0. Peak 35.23 deg, drift 20.37 m, end   0.01 deg, lateral 2.97 m, hits 0
+120 Hz, assist=0. Peak 35.34 deg, drift 20.32 m, end   0.01 deg, lateral 2.92 m, hits 0
+144 Hz, assist=0. Peak 35.34 deg, drift 20.32 m, end   0.01 deg, lateral 2.92 m, hits 0
+Passed post-impact slide rejection, catch and re-arm.
+Passed 208 impacts and repair, 3 throttle bursts, 360000 random steps

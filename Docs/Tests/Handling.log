@@ -1,0 +1,21 @@
+At 150 m. Launch 2.706 s to 100.16 km/h in 38.42m. Brake in 2.478s, 34.64m, 0 contacts.
+At 550 m. Launch 2.589 s to 100.13 km/h in 36.79m. Brake in 2.528s, 35.47m, 0 contacts.
+At 950 m. Launch 2.706 s to 100.16 km/h in 38.42m. Brake in 2.478s, 34.64m, 0 contacts.
+At 1350 m. Launch 2.589 s to 100.13 km/h in 36.79m. Brake in 2.528s, 35.47m, 0 contacts.
+assist 1  hand 0.500  catch 0.472 at -1.00  gas 1.00  peak  30.1  slide 18.53 m   0.86 s   3.47 m wide  end  0.0deg  hit 0  spin 0  bank 18.5 m  caught 1
+assist 1  hand 0.500  catch 0.472 at +0.00  gas 1.00  peak  33.9  slide 28.21 m   1.39 s   6.16 m wide  end 11.8deg  hit 1  spin 0  bank  0.0 m  caught 0
+assist 1  hand 0.500  catch 0.472 at -1.00  gas 0.00  peak  31.0  slide 16.61 m   0.83 s   3.93 m wide  end  0.0deg  hit 0  spin 0  bank 16.6 m  caught 1
+assist 1  hand 0.500  catch 0.472 at -1.00  gas 0.38  peak  30.4  slide 16.91 m   0.81 s   3.15 m wide  end  0.0deg  hit 0  spin 0  bank 16.9 m  caught 1
+assist 1  hand 0.500  catch 0.472 at -1.00  gas 0.69  peak  30.0  slide 17.74 m   0.83 s   3.38 m wide  end  0.0deg  hit 0  spin 0  bank 17.7 m  caught 1
+assist 1  hand 0.500  catch 0.472 at -1.00  gas 1.00  peak  30.1  slide 18.53 m   0.86 s   3.47 m wide  end  0.0deg  hit 0  spin 0  bank 18.5 m  caught 1
+No path feedback. 2025 inputs, 294 caught and held, 1724 contact, 0 spins. Longest example
+assist 1  hand 0.733  catch 0.722 at -0.84  gas 1.00  peak  38.5  slide 23.28 m   1.16 s   5.46 m wide  end  0.0deg  hit 0  spin 0  bank 23.3 m  caught 1
+assist 0  hand 0.500  catch 0.472 at -1.00  gas 1.00  peak  35.3  slide 20.32 m   0.93 s   2.92 m wide  end  0.0deg  hit 0  spin 0  bank 20.3 m  caught 1
+assist 0  hand 0.500  catch 0.472 at +0.00  gas 1.00  peak  85.4  slide 19.85 m   0.96 s   5.98 m wide  end 78.9deg  hit 1  spin 1  bank  0.0 m  caught 0
+assist 0  hand 0.500  catch 0.472 at -1.00  gas 0.00  peak  39.5  slide 21.83 m   1.13 s   5.90 m wide  end  0.0deg  hit 0  spin 0  bank 21.8 m  caught 1
+assist 0  hand 0.500  catch 0.472 at -1.00  gas 0.38  peak  37.0  slide 19.32 m   0.93 s   3.11 m wide  end  0.0deg  hit 0  spin 0  bank 19.3 m  caught 1
+assist 0  hand 0.500  catch 0.472 at -1.00  gas 0.69  peak  36.1  slide 19.86 m   0.93 s   2.79 m wide  end  0.0deg  hit 0  spin 0  bank 19.9 m  caught 1
+assist 0  hand 0.500  catch 0.472 at -1.00  gas 1.00  peak  35.3  slide 20.32 m   0.93 s   2.92 m wide  end  0.0deg  hit 0  spin 0  bank 20.3 m  caught 1
+No path feedback. 2025 inputs, 118 caught and held, 1421 contact, 1078 spins. Longest example
+assist 0  hand 0.600  catch 0.700 at -1.00  gas 1.00  peak  47.1  slide 25.44 m   1.21 s   5.94 m wide  end  0.1deg  hit 0  spin 0  bank 25.4 m  caught 1
+0 failures

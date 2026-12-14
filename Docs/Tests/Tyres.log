@@ -1,0 +1,12 @@
+assisted launch 0-100 = 2.667 s | maximum longitudinal tyre slip 0.122 | peak rubber trail 0.000
+PASS launch under its own torque
+PASS no false drift smoke during assisted straight launch
+service brake 100-0 = 2.444 s | 33.94 m | peak slip 0.21 | slowest rim at 5.02 m/s ground = 3.96 m/s
+PASS service braking and anti-lock control
+handbrake | locked rear 0.000 rad/s | driven front 23.908 m/s | lateral wheel-speed difference 2.928 rad/s | mark 1.071
+PASS rear lock does not lock front wheels
+PASS independent inner and outer wheel speeds
+PASS shoulder fraction at each contact
+shoulder fraction front L 0.00 R 0.62 rear L 0.00 R 0.62
+18940 unloaded tyre evaluations returned zero grip and zero force.
+PASS 1444184 tyre contact evaluations | peak resultant / grip 1.000000 | smallest load fraction 0.0696

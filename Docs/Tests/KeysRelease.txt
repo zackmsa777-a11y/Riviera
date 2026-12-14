@@ -1,0 +1,28 @@
+0123  PASS  start screen                 0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0143  PASS  enter                        0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0271  PASS  gas                         19.19m    73.05km/h   slip  +0.00   gear 1   view 0   mix block 512
+0319  PASS  steer and handbrake         37.39m    82.07km/h   slip  -9.01   gear 2   view 0   mix block 512
+0344  PASS  drift                       46.40m    75.42km/h   slip -29.65   gear 1   view 0   mix block 512
+0349  PASS  freeze                      47.10m    75.34km/h   slip -30.06   gear 1   view 0   mix block 512
+0402  PASS  orbit and aperture          47.10m    75.34km/h   slip -30.06   gear 1   view 0   mix block 512
+0431  PASS  simulation frozen           47.10m    75.34km/h   slip -30.06   gear 1   view 0   mix block 512
+0441  PASS  resume                      49.16m    73.38km/h   slip -27.00   gear 1   view 0   mix block 512
+0462  PASS  far chase                   55.82m    66.71km/h   slip  -9.55   gear 1   view 1   mix block 512
+0492  PASS  hood                        64.31m    63.95km/h   slip  +0.00   gear 1   view 2   mix block 512
+0526  PASS  driver seat                 73.53m    53.33km/h   slip  +4.93   gear 1   view 3   mix block 512
+0542  PASS  look behind                 77.58m    51.45km/h   slip  -0.02   gear 1   view 3   mix block 512
+0565  PASS  pause                       81.55m    50.42km/h   slip  -0.00   gear 1   view 3   mix block 512
+0597  PASS  time and paint              81.55m    50.42km/h   slip  -0.00   gear 1   view 3   mix block 512
+0625  PASS  menu camera                 81.55m    50.42km/h   slip  -0.00   gear 1   view 0   mix block 512
+0654  PASS  restart                      0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0692  PASS  shift and telemetry          2.11m    21.87km/h   slip  +0.00   gear 2   view 0   mix block 512
+0714  PASS  hide and mute                4.48m    22.96km/h   slip  +0.00   gear 2   view 0   mix block 512
+0760  PASS  day automatic                9.14m    20.94km/h   slip  +0.00   gear 1   view 0   mix block 512
+0784  PASS  repair                       9.91m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0842  PASS  reverse                      7.85m    16.39km/h   slip  +0.00   gear -1   view 0   mix block 512
+0940  PASS  zoom and exposure            0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0962  PASS  exit camera                  0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0971  PASS  local save                   0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0971  PASS  settings readback            0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0971  PASS  records readback             0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512
+0971  PASS  reject broken record         0.00m     0.00km/h   slip  +0.00   gear 0   view 0   mix block 512

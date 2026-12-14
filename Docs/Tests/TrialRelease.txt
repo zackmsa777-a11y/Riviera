@@ -1,0 +1,21 @@
+NativeRelease lap 55.85 contacts 0 frames 4004
+total mean 71.67 fps, p95 16.75 ms, p99 17.86 ms, max 22.07 ms, >33ms 0, mean scale 96.6%
+day mean 73.54 fps, p95 16.19 ms, p99 17.33 ms, max 19.30 ms, >33ms 0, mean scale 94.8%
+night mean 69.70 fps, p95 17.11 ms, p99 18.40 ms, max 22.07 ms, >33ms 0, mean scale 98.5%
+Slow frames [(4111, 22.07, 1573), (4046, 20.35, 1539), (4013, 19.94, 1522), (4098, 19.82, 1566)]
+Rendered stereo frames 2680832 in 55.850s. Observed 48000.8 Hz | 512 frames per block | peak callback 0.954 ms, 0 blocks over budget
+Peak -2.16 dBFS | RMS -17.93 | quietest 10 ms -24.92 | zero blocks 0
+CabinRelease lap 55.85 contacts 0 frames 3977
+total mean 71.19 fps, p95 16.98 ms, p99 18.43 ms, max 21.41 ms, >33ms 0, mean scale 96.8%
+day mean 72.33 fps, p95 16.72 ms, p99 17.80 ms, max 19.06 ms, >33ms 0, mean scale 95.2%
+night mean 69.99 fps, p95 17.29 ms, p99 18.78 ms, max 21.41 ms, >33ms 0, mean scale 98.6%
+Slow frames [(4120, 21.41, 1592), (4055, 21.18, 1558), (3989, 20.64, 1524), (4096, 20.16, 1580)]
+Rendered stereo frames 2680832 in 55.849s. Observed 48001.1 Hz | 512 frames per block | peak callback 0.954 ms, 0 blocks over budget
+Peak -2.65 dBFS | RMS -19.62 | quietest 10 ms -27.48 | zero blocks 0
+StallRelease lap 0.0 contacts 0 frames 256
+total mean 64.93 fps, p95 16.93 ms, p99 18.72 ms, max 145.66 ms, >33ms 1, mean scale 85.0%
+day mean 64.93 fps, p95 16.93 ms, p99 18.72 ms, max 145.66 ms, >33ms 1, mean scale 85.0%
+Slow frames [(272, 145.66, 18), (193, 18.94, 1), (165, 18.72, 0), (222, 18.07, 5)]
+Rendered stereo frames 188416 in 3.927s. Observed 47975.5 Hz | 512 frames per block | peak callback 0.863 ms, 0 blocks over budget
+Peak -1.90 dBFS | RMS -12.91 | quietest 10 ms -20.98 | zero blocks 0
+Injected stall 145.7 ms | audio advanced 149.33 ms (7168 stereo frames).
