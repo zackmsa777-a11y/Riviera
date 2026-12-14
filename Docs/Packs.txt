@@ -1,0 +1,2 @@
+62237c1263cf78c66ac13f0ddc8b8667c94d4ed64d309999cb8f04624eabbef9  Riviera-Content.zip
+8d1c599bee147a523a17d93a8ebb94019550c0e643c73580b5511d09baefaf3c  Riviera-Authoring.zip

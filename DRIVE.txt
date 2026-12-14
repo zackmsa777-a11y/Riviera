@@ -1,0 +1,81 @@
+R I V I E R A    /    L A   C O R N I C H E
+Bugatti Chiron  •  1.6 km  •  Single player  •  Windows x64
+
+START
+Run Riviera.exe in this folder. Keep the Engine and Riviera subfolders
+beside it. The game opens on the coast with a live view of your car.
+No account, web browser, editor or network connection is required.
+
+Press Enter, click DRIVE or press A on a controller to start.
+Pick a live demonstration from the title screen with 1, 2 or 3.
+  1   Coast Run     30 s     Two drifts, orbit, cockpit, day to night
+  2   Crash Test    20 s     A scrape, a hard hit, a spin and a damage close-up
+  3   Tunnel Run    30 s     Daylight chase through the gallery at 201 km/h
+On a controller use D-pad left, right or up for the corresponding drive.
+Steer or touch the throttle to take control during a demonstration.
+The camera and speed carry over. Completed demos return to the title.
+
+FIRST CORNER
+Try 85 to 105 km/h. Turn right as the road starts to curve. Briefly
+hold Space while steering, then release it. Tap left to catch the rear,
+ease the steering back to centre, and feed in throttle. Recover the car
+to bank the distance. A spin into the barrier cancels the score.
+To hear the limiter when parked, hold Space, press W and lift off.
+
+ON THE ROAD
+W / S         Throttle and brake. Hold S at a stop to reverse.
+A / D         Steer. The arrow keys work too.
+Space         Handbrake
+C / Q         Cycle four cameras / hold to look behind
+Left drag     Orbit. Zoom with the wheel while parked.
+Right drag    Pan a zoomed-in parked view. Middle click resets.
+N / P         Day or night / cycle five paint finishes
+Y             Toggle raised rear wing. The airbrake works automatically.
+V             Toggle stability assistance
+G             Automatic or manual shifting. Use E to shift up, X down.
+T / H         Timing and telemetry / hide driving HUD
+B / M / F     Motion blur / mute engine and effects / fullscreen
+Backspace     Repair and rejoin from the current location
+R             Restart at the line
+Tab / F12     Freeze for photo mode / save a still
+Esc           Settings, restart, return to title or quit
+In menus use arrows and Enter, or click. Right-click steps back through
+a setting. Return to title and quit require a second selection.
+
+CONTROLLER    Xbox-style inputs
+RT / LT       Throttle and brake or reverse
+Left stick    Steer
+Right stick   Orbit
+A / B         Handbrake / restart
+X / Y         Day or night / camera
+LB / RB       Look back / toggle manual
+D-pad L/R     Downshift / upshift when manual
+D-pad U/D     Telemetry / stability assistance
+LS / RS       Photo mode / paint
+View / Menu   Repair / pause
+D-pad         Select and adjust while paused. A accepts and B resumes.
+Set controller vibration to Off, Light or Full in Settings. The motors
+respond to shifts, tyre slip, road speed, landings and contact.
+
+PHOTO MODE
+Drag left to orbit or right to pan. Use the scroll wheel or W and S
+to zoom. Hold left Shift for fine positioning. B changes the aperture,
+Z and V move focus, E and X change exposure. R resets the lens.
+H hides controls. Press Enter or F12 to save. Tab or Esc resumes.
+The controller uses both sticks, triggers, RB for aperture, the D-pad
+for exposure and focus and A to save. B returns to the road.
+Look in %LOCALAPPDATA%\Riviera\Saved\Shots for your PNGs.
+
+LOCAL RECORDS
+The game remembers your best clean lap, longest recovered drift, paint,
+graphics preset, gearbox, stability assist, vibration, blur and sound in
+%LOCALAPPDATA%\Riviera\Saved\Driver.riv. Demonstrations do not set records.
+
+GRAPHICS
+Adaptive is the default. It changes internal resolution with frame time.
+Use Performance for more headroom or High to keep full resolution.
+T shows the current frame rate and scale. The recordings use High and
+a fixed clock. Their playback rate is independent of live game speed.
+
+This is a noncommercial fan project. See CREDITS.txt for asset terms.
+

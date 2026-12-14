@@ -1,0 +1,94 @@
+RIVIERA  /  CREDITS AND ASSET SOURCES
+
+VEHICLE
+Bugatti Chiron 2017 by Bob Kimani (Kimz Auto), shared by apexmesh
+https://blendswap.com/blend/32484
+Adaptation by 1337Impact
+https://github.com/1337Impact/bugatti-chiron-showroom/blob/main/ASSETS.md
+Creative Commons Attribution-NonCommercial (CC BY-NC)
+https://creativecommons.org/licenses/by-nc/4.0/
+
+This project adapts the shell and wing. It reorganizes the meshes,
+adjusts pivots and rebuilds or details the wheels, tyres, grille, brakes,
+engine trim, exhausts, cabin, instruments, lighting and moving panels.
+It adds original Unreal materials and localized damage. The vehicle asset
+and its adaptations are for credited noncommercial use.
+
+Design references include Bugatti's Chiron press photography, Waqas Alam's
+2016 Chiron and Ryan Duffield's interior study.
+https://newsroom.bugatti.com/press-releases/geneva-international-motor-show-2016
+https://sketchfab.com/3d-models/bugatti-chiron-2016-b9b0fe27072441e1933c8e17465c2316
+https://ryanduffield.artstation.com/projects/nQY8yo
+
+LANDSCAPE AND SURFACES
+Poly Haven, CC0. The scenery and materials use adapted scans, reduced
+geometry, custom placements and blended texture layers.
+https://polyhaven.com/license
+https://polyhaven.com/a/island_tree_01
+https://polyhaven.com/a/island_tree_02
+https://polyhaven.com/a/coastal_cliff_02
+https://polyhaven.com/a/boulder_01
+https://polyhaven.com/a/shrub_04
+https://polyhaven.com/a/flower_gazania
+https://polyhaven.com/a/grass_medium_01
+https://polyhaven.com/a/asphalt_track
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/namaqualand_cliff_02
+https://polyhaven.com/a/rock_face_01
+https://polyhaven.com/a/rock_face_02
+https://polyhaven.com/a/sand_rocks_small_01
+https://polyhaven.com/a/pine_tree_01
+https://polyhaven.com/a/marble_cliff_02
+https://polyhaven.com/a/brown_leather
+https://polyhaven.com/a/bark_brown_02
+https://polyhaven.com/a/rock_boulder_cracked
+
+The road layout, gallery, dressing, light survey, vegetation assemblies,
+coastal backdrops, shaders and decals were made for Riviera. The project
+uses generated imagery for parts of the distant scenery.
+
+AUDIO
+The engine combines synthesized firing orders, pitch-tracked rev layers
+and recorded loops. It is an interpretation of a W16. The donor recordings
+come from other vehicles and effects. They have been cut, retuned, filtered,
+layered and mixed in response to simulated loads, speed and collisions.
+
+Racing car engine sound loops by domasx2
+https://opengameart.org/content/racing-car-engine-sound-loops
+Car Go Fast! by Beetlemuse
+https://freesound.org/people/Beetlemuse/sounds/678961/
+Screeching tyres / tires by johnnydekk
+https://freesound.org/people/johnnydekk/sounds/614627/
+Tire-squeal by JeffPearson
+https://freesound.org/people/JeffPearson/sounds/850041/
+Performance Cars by muted.io
+https://muted.io/performance-cars/
+Import car revs on Chassis Dyno with Turbo by editboy23
+https://freesound.org/people/editboy23/sounds/496171/
+Impact Sounds by Kenney
+https://kenney.nl/assets/impact-sounds
+impactPlate_heavy_001, impactMetal_medium_002, impactPlate_heavy_003,
+impactMetal_heavy_004
+Additional impact recordings by squareal and magnuswaker
+https://freesound.org/people/squareal/sounds/237375/
+https://freesound.org/people/magnuswaker/sounds/592388/
+Metal Scrape by magnuswaker
+https://freesound.org/people/magnuswaker/sounds/530075/
+Metal scrape on concrete by Rvgerxini
+https://freesound.org/people/Rvgerxini/sounds/488901/
+
+Public-domain dedication for CC0 assets
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ENGINE
+Built with Unreal Engine 5.9. Unreal is a trademark or registered trademark
+of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.
+Additional runtime notices accompany the packaged game.
+
+TRADEMARKS
+Bugatti and Chiron belong to their respective owners. This independent
+fan project has no affiliation with Bugatti, Epic Games, Microsoft,
+Playground Games or Turn 10 Studios. Reference footage is excluded from
+the distribution. No Forza assets, code or recordings are included.
+

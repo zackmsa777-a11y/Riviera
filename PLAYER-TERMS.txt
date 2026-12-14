@@ -1,0 +1,22 @@
+Riviera  /  Player terms
+
+By using this free game you agree to these terms. If you do not agree,
+do not run it. You may install and play Riviera for personal, noncommercial
+use. Keep the credits and notices with your copy.
+
+Unreal Engine technology is supplied only as an inseparable part of the
+compiled game. You may use it within the game as needed to play. No rights
+to the engine as a standalone product are granted here. Epic and its
+licensors retain their rights. Developers should obtain their own engine
+installation from Epic under its Unreal Engine license.
+
+To the fullest extent permitted by applicable law, the game is supplied as
+is. The developer, Epic and its licensors disclaim all representations,
+warranties, conditions and liabilities relating to the Unreal Engine
+technology included in this game, including any implied warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+Nothing here limits rights that cannot be excluded by law.
+
+Third-party works remain subject to their respective terms. See CREDITS.txt
+and NOTICES.txt. These player terms do not limit existing rights under
+Creative Commons licenses.
