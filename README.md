@@ -6,6 +6,8 @@
 
 ![The blue Chiron sliding along the coast with the active wing raised and smoke coming off the rear tyres](Docs/Images/slide.webp)
 
+[**From first build to release**](Docs/DEVELOPMENT.md) · [Physics and rendering](Docs/ENGINEERING.md) · [Laptop benchmarks](Docs/PERFORMANCE.md) · [Three recorded drives](Docs/DRIVES.md)
+
 ## Get behind the wheel
 
 Extract the whole Windows ZIP, read the [player terms](PLAYER-TERMS.txt) and open **Riviera.exe**. The game runs locally. Keep the Engine and Riviera directories beside the executable. The download is an unsigned independent build. Check its SHA-256 against the release checksums.
@@ -55,7 +57,7 @@ The three drives run in the game. [Footage.h](Source/Riviera/Footage.h) feeds st
 - **A moving reflection of the coast.** The game samples nearby views of the road from a day and a night survey. The shader uses depth to shift reflected features as the car moves. [See the projection math](Tools/RoadLight.hlsl).
 - **A 48 kHz stereo motor.** A procedural source blends recorded loops, engine orders, turbo load, tyres, air, impact and scrape layers. This is a W16 interpretation built from several sources. [Read the mixer](Source/Riviera/ChironMix.h).
 
-[Engineering tour](Docs/ENGINEERING.md) · [Source map and asset pipeline](Docs/BUILD.md) · [Performance measurements](Docs/PERFORMANCE.md)
+[Source map and asset pipeline](Docs/BUILD.md) · [Live recording tools](Tools/Film.ps1) · [Tyre tests](Tools/Tyres.cpp)
 
 ## On a 4 GB laptop GPU
 

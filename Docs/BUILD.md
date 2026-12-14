@@ -83,4 +83,10 @@ Only the finished Content pack is required for play and ordinary development. Th
 | Reflections | Launch the editor with the project and `-game -RivieraTest=Survey -RenderOffscreen -NoSound`. Verify the two light files in Saved are each 314572800 bytes. Copy them into Content/Data. Run [BakeSky.py](../Tools/BakeSky.py), then [SkyLight.py](../Tools/SkyLight.py) via Unreal Python. |
 | Engine sound | [Motor.py](../Tools/Motor.py) preserves the first five loops of the supplied Motor.rpm bank and rebuilds the load and impact layers. [OnLoad.py](../Tools/OnLoad.py) then writes the scrape and dyno layers. Both need FFmpeg and NumPy. |
 
+## Check a download
+
+[Pack digests](Packs.txt) cover the two asset ZIPs. SHA256SUMS.txt in the release also covers the game and videos. The [Windows file list](Manifests/Windows-files.txt) covers the extracted game. [Content](Manifests/Content-files.txt) and [Authoring](Manifests/Authoring-files.txt) list each individual asset. These checks identify transfer errors and help track local edits. The release build is unsigned. The public archive omits staging manifests and the Windows account name was removed from three build-path strings in the compiled game. The published executable was tested after this cleanup.
+
+## Scope of the working files
+
 The authoring pack preserves the inputs for the final scene and intermediate geometry. A few tools record the development process and assume previous passes have already run. Opening the supplied cooked game or rebuilding from Content does not depend on replaying that history.
